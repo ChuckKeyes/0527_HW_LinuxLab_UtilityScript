@@ -1,0 +1,50 @@
+1. Use the GitBash or terminal to create a linux-python-lab nested within your cloudFundamentals/ folder
+	-ensure you setup and link a GitHub to this directory prior to going further. 
+
+2. Within linux-python-lab/ folder, create three folders: data scripts reports
+
+3. Use nano to create and open /data/server_usage.txt
+
+4. Paste the following into the Nano window:
+
+web01,45
+web02,82
+db01,91
+cache01,63
+backup01,77
+
+5. To save and exit the Nano editor, press Ctrl + X. Next, when prompted to save your changes, press Y. Last, hit Enter to confirm the file name.
+
+6. Use the touch command to create a file: /scripts/check_usage.py
+
+7. Create a "Hello World!" Print statement in check_usage.py
+	- Save file or auto-save
+
+8. Run the python from the CLI:
+	Mac:
+		python3 scripts/check_usage.py
+	PC:
+		python scripts/check_usage.py
+
+9. Copy the contents of check_usage.txt file into your check_usage.py
+
+10. Use the touch CLI command to create a file run_audit.sh at top level directory
+
+11. Copy the contents of run_audit.txt into run_audit.sh
+	- Make sure that you alter the python command for your OS. It uses the same 		exact syntax as step 8.
+
+12. chmod the run_audit.sh file so it will be executable
+
+13. Use ls -R to get a view of all your current files. 
+
+14. run:
+
+	./run_audit.sh
+
+If you were successful, your bash script will invoke your python script, which will read your data file and give an output. 
+
+HW Lab portion:
+
+From here continue to experimenting with these files. What else can you add to the bash script? (think of the cli commands you know) can you write and invoke a different python script? Can you implement conditional statements in your bash script?
+
+Make at least 10 code changes across the python and bash script files. 
