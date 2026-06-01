@@ -17,3 +17,5 @@ with open(file_path, "r") as file:
             print(f"WARNING: {server_name} is at {usage}% disk usage")
         else:
             print(f"OK: {server_name} is at {usage}% disk usage")
+            
+            
